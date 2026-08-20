@@ -50,7 +50,7 @@ jobs:
         with:
           allure-endpoint: ${{ secrets.ALLURE_ENDPOINT_TESTING }}
           allure-token: ${{ secrets.ALLURE_TOKEN_TESTING }}
-          allure-project-id: 276
+          allure-project-id: 13407
       - name: Run pytest tests
         run: |
           if [ "${{ matrix.THREADS }}" != "ONE" ]; then
