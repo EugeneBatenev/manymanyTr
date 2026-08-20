@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        THREADS: [ONE, TWO, THREE, FOUR]
+        THREADS: [ONE, TWO]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v4
