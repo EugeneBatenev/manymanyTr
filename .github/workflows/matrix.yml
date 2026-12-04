@@ -14,17 +14,20 @@ on:
           - tests/attachments
           - tests/fixtures
           - tests
-        default: tests/poco
+        default: tests
       PYTEST_THREADS:
         description: "How many threads, sire?"
         required: true
-        default: 1
+        default: "2"
       ALLURE_JOB_RUN_ID:
         description: "ALLURE_JOB_RUN_ID service parameter. Leave blank."
         required: false
       ALLURE_USERNAME:
         description: "ALLURE_USERNAME service parameter. Leave blank"
         required: false
+        
+  schedule:
+    - cron: '15 * * * *' # Каждый час в HH:15 UTC
 env:
   ALLURE_RESULTS: "allure-results"
   ALLURE_JOB_RUN_ID: ${{ github.event.inputs.ALLURE_JOB_RUN_ID }}
