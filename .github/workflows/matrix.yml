@@ -26,8 +26,8 @@ on:
         description: "ALLURE_USERNAME service parameter. Leave blank"
         required: false
         
-  schedule:
-    - cron: '15 * * * *' # Каждый час в HH:15 UTC
+# schedule:
+#  - cron: '15 * * * *' # Каждый час в HH:15 UTC
 env:
   ALLURE_RESULTS: "allure-results"
   ALLURE_JOB_RUN_ID: ${{ github.event.inputs.ALLURE_JOB_RUN_ID }}
