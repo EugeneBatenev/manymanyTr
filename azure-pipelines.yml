@@ -44,8 +44,8 @@ steps:
     printenv
   displayName: 'running pytest tests'
   env:
-    ALLURE_ENDPOINT: https://demo.testops.cloud
-    ALLURE_PROJECT_ID: $(ALLURE_PROJECT_ID)
+    ALLURE_ENDPOINT: https://testing.qameta.in
+    ALLURE_PROJECT_ID: 10983
     ALLURE_TOKEN: $(ALLURE_TOKEN)
     ALLURE_RESULTS: $(ALLURE_RESULTS)
     ALLURE_LAUNCH_NAME: "$(Build.DefinitionName)-$(Build.BuildNumber)"
