@@ -14,6 +14,23 @@ trigger:
 pool:
   vmImage: ubuntu-latest
 
+parameters:
+  - name: TESTS_TYPE
+    displayName: Select type of tests
+    type: string
+    default: tests
+    values:
+      - tests/poco
+      - tests/unit-many
+      - tests/unit
+      - tests/attachments
+      - tests/fixtures
+      - tests
+  - name: PYTEST_THREADS
+    displayName: Number of pytest workers
+    type: number
+    default: 2 
+
 steps:
 - task: Bash@3
   displayName: 'Install pytest'
